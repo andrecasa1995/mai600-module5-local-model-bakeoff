@@ -1,0 +1,13 @@
+﻿Model,Prompt ID,Prompt Type,Accuracy,Helpfulness,Format,Completeness,Grounding,Clarity,Speed,Overall Notes
+llama3.2:3b,BOP-P1,Summarization,4,4,5,4,4,5,4,"Clear leadership summary, but the next action is somewhat implicit."
+llama3.2:3b,BOP-P2,Classification,5,5,5,5,4,5,4,Correctly identified Schedule risk with a clear explanation.
+llama3.2:3b,BOP-P3,Structured Output,4,4,5,5,4,5,4,Returned valid JSON only; impact and risk wording include minor interpretation.
+llama3.2:3b,BOP-P4,Hallucination-Sensitive,4,4,5,4,3,5,3,"Avoided dates and owners, but added some assumptions about project state and sequencing."
+llama3.2:3b,BOP-P5,Reasoning,4,5,5,5,3,5,2,"Correct delay recommendation and comprehensive memo, but it adds unsupported contextual assumptions."
+llama3.2:3b,BOP-P6,Tone / Persona,3,4,5,4,2,4,3,"Clearer for executives, but invents effects on payments and customer management not given in the source."
+qwen2.5:3b,BOP-P1,Summarization,4,4,5,4,4,5,4,Clear concise summary; the next action is not stated explicitly.
+qwen2.5:3b,BOP-P2,Classification,5,5,5,5,4,5,4,Correct Schedule classification with a strong explanation.
+qwen2.5:3b,BOP-P3,Structured Output,4,4,2,5,3,5,3,"Content is structured, but it violates JSON-only formatting by wrapping the answer in a Markdown code fence."
+qwen2.5:3b,BOP-P4,Hallucination-Sensitive,5,4,5,4,5,5,5,Very concise and fully grounded; correctly avoids inventing dates or owners.
+qwen2.5:3b,BOP-P5,Reasoning,2,3,5,5,1,4,1,"Major hallucination risk: invented testing stages, defect details, system stability, and a phased-launch scenario."
+qwen2.5:3b,BOP-P6,Tone / Persona,5,5,5,5,5,4,5,Accurate and grounded executive rewrite; retains the ETL acronym but explains the issue clearly.

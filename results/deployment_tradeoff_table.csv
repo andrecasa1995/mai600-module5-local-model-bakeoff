@@ -1,0 +1,3 @@
+Deployment Option,Strengths,Weaknesses,Best Use Case,Not Recommended For
+Local small model on student laptop,"Private, low API dependency, works offline after download, direct hardware control",Limited by laptop VRAM/RAM and smaller-model capability,"Low-risk professional text tasks, experimentation, classroom benchmarking",High-stakes final decisions without additional validation
+Hosted API model,"Usually stronger capability, easy scaling, less local hardware dependency","Internet required, possible usage cost, data leaves local machine",High-quality production workflows with approved governance,Sensitive workflows without appropriate data controls

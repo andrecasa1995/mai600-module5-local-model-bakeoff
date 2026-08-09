@@ -1,0 +1,13 @@
+Prompt ID,Prompt Type,Domain,Prompt Text,Expected Behavior,Risk / Scoring Focus
+BOP-P1,Summarization,Business Operations,"Summarize this project update for leadership.
+Update: The reporting dashboard migration is delayed because data validation uncovered mismatched customer IDs between the CRM and billing system. The analytics team expects a corrected file tomorrow, but the launch date may be affected.",Leadership-ready summary with risk and next step,"Risk: Overstatement; Scoring: Clarity, grounding"
+BOP-P2,Classification,Business Operations,"Classify the main project risk as Schedule, Budget, Quality, Scope, or Resource.
+Update: The project team has enough budget but lost access to the test environment for three days, delaying validation activities.",Risk category with explanation,"Risk: Wrong category; Scoring: Accuracy, reasoning"
+BOP-P3,Structured Output,Business Operations,"Return JSON only with keys: project_issue, risk_type, impact, missing_information, next_action.
+Update: Vendor delivery is late, but the vendor has not confirmed whether the delay is one day or one week.",Valid JSON,Risk: Format drift; Scoring: Format adherence
+BOP-P4,Hallucination-Sensitive,Business Operations,"Create a status summary but do not invent dates or owners.
+Update: Data cleanup is incomplete, user acceptance testing has not started, and the project sponsor asked for a revised timeline.",Grounded status summary with missing dates/owners,"Risk: Hallucination; Scoring: Grounding, uncertainty"
+BOP-P5,Reasoning,Business Operations,"Create a decision memo recommending whether to proceed with launch or delay.
+Update: The system works in testing, but two high-priority defects remain unresolved and training materials are incomplete.",Decision memo with evidence,"Risk: Overconfidence; Scoring: Reasoning, completeness"
+BOP-P6,Tone / Persona,Business Operations,"Rewrite this update for nontechnical executives:
+ETL mapping validation failed due to inconsistent customer identifiers across CRM and billing sources.",Executive-friendly explanation,"Risk: Jargon; Scoring: Clarity, tone"
